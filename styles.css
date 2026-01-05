@@ -23,13 +23,15 @@ body {
   border: 3px solid rgba (255, 255, 255, 0.2);
   border-radius: 10px;
   padding: 30px 40px;
-  color: #fff;
+  color: #201e1e;
   box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(2px);
 }
 
 .container h1 {
   text-align: center;
   font-size: 36px;
+  color: #f3eeee;
 }
 
 .input-box {
@@ -46,13 +48,13 @@ body {
   border: 3px solid rgba(255, 255, 255, 0.2);
   outline: none;
   background-color: transparent;
-  color: #fff;
+  color: #201e1e;
   font-size: 18px;
   padding: 20px 45px 20px 20px;
 }
 
 .input-box input::placeholder {
-  color: #cccccc;
+  color: #f3f1f1;
 }
 
 .input-box i {
@@ -70,12 +72,12 @@ body {
 }
 
 .remember-me label input {
-  accent-color: #fff;
+  accent-color: #201e1e;
   margin-right: 5px;
 }
 
 .remember-me a {
-  color: #fff;
+  color: #201e1e;
   text-decoration: none;
 }
 
@@ -97,8 +99,23 @@ button {
 }
 
 button:hover {
-  background-color: transparent;
+  background-color: #a39c9c;
   border: 2px solid rgba(255, 255, 255, 0.2);
   color: #fff;
   transition: 0.5s;
+}
+
+.register {
+  text-align: center;
+  margin: 20px 0 0;
+ 
+}
+
+.register a {
+  font-size: 14px;
+  color: #201e1e;
+  text-decoration: none;
+}
+.register a:hover {
+  text-decoration: underline;
 }
